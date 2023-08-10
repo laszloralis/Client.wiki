@@ -1,7 +1,7 @@
 # First steps
 
 You should install **Node.js**. I suggest you also install an IDE (e.g. **Visual-Code**).
-
+You will also need Git to download the repository (Alternatively, you can download the source as a zip file).
 
 # Vite
 
