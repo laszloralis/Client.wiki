@@ -64,20 +64,20 @@ Start the git bash in the project directory and use the following commands:
 `$ git checkout master`
 
 
-That's it! 
-If the server runs on your machine, you can run a development build with
+That's it!
+
+# Run (development)
+ 
+You can run a development build with
 
 `npm run dev`
 
-You can also find the latest build at the following link:
+(The **Server** should run on your machine)
+
+# Run (latest build)
+
+You can find the latest build at the following link:
 
 [**Latest build**](https://the-key-test-application.netlify.app/)
 
-
-
-
-
-
-
-
-
+(The **Server** should run on your machine)
