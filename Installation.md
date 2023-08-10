@@ -5,7 +5,7 @@ You will also need Git to download the repository (Alternatively, you can downlo
 
 # Vite
 
-We will use vite to create the project. You can create the project with the following command in the terminal:
+We will use vite to create the project. If Node.js is installed, you can create the project with the following command in the terminal:
 
 ![_1](https://github.com/laszloralis/Client/assets/77840450/8d569d4c-e636-40c5-90c5-b4363e823e7b)
 
@@ -43,7 +43,9 @@ You can install it from the console:
 
 `npm install websocket`
 
-# Git Repo
+# The git repository
+
+Instead of cloning, we should fetch the repository, because our destination directory is not empty.
 
 ## Preparations
 
