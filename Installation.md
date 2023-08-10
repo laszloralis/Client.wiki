@@ -1,6 +1,6 @@
 # First steps
 
-You should install Node.js. I suggest you also install an IDE (e.g. Visual-Code).
+You should install **Node.js**. I suggest you also install an IDE (e.g. **Visual-Code**).
 
 
 # Vite
