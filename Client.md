@@ -35,13 +35,13 @@ After creating the project, you should open the project directory and install th
 
 After the project creation you should install some additionl libraries...
 
-### Chakra (user interface)
+### Chakra (user interface components)
 
 You can install it from the console:
 
 `npm i @chakra-ui/react @emotion/react @emotion/styled framer-motion`
 
-### Websocket (for the websocket communication)
+### Websocket (websocket communication library)
 
 `npm install websocket`
 
@@ -55,7 +55,7 @@ You can install it from the console:
 
 ### Git-Bash
 
-start the git bash in the project directory and use the following commands:
+Start the git bash in the project directory and use the following commands:
 
 `$ git init`
 
