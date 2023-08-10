@@ -1,11 +1,9 @@
-# Installation
-
-## First steps
+# First steps
 
 You should install Node.js. I suggest you also install an IDE (e.g. Visual-Code).
 
 
-## Vite
+# Vite
 
 We will use vite to create the project. You can create the project with the following command in the terminal:
 
@@ -31,29 +29,29 @@ After creating the project, you should open the project directory and install th
 
 `npm install`
 
-## Additional libraries
+# Additional libraries
 
 After the project creation you should install some additionl libraries...
 
-### Chakra (user interface components)
+## Chakra (user interface components)
 
 You can install it from the console:
 
 `npm i @chakra-ui/react @emotion/react @emotion/styled framer-motion`
 
-### Websocket (websocket communication library)
+## Websocket (websocket communication library)
 
 `npm install websocket`
 
-## Git Repo
+# Git Repo
 
-### Preparations
+## Preparations
 
 - go to the project directory
 - delete the following directories: '**public**', '**src**'
 - also delete the file '**index.html**'
 
-### Git-Bash
+## Git-Bash
 
 Start the git bash in the project directory and use the following commands:
 
