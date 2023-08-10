@@ -72,7 +72,7 @@ You can run a development build with
 
 `npm run dev`
 
-(The **Server** should run on your machine)
+(The **Server** must be running on your computer!)
 
 # Run (latest build)
 
@@ -80,4 +80,4 @@ You can find the latest build at the following link:
 
 [**Latest build**](https://the-key-test-application.netlify.app/)
 
-(The **Server** should run on your machine)
+(The **Server** must be running on your computer!)
